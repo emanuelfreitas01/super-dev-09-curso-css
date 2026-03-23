@@ -1,0 +1,124 @@
+.caixa {
+    width: 150px;
+    display: inline-block;
+    background-color: beige;
+    height: 150px;
+}
+
+.borda-topo {
+    border-top-width: 2px;
+    border-top-style: solid;
+    border-top-color: violet;
+}
+
+.borda-direita {
+    border-right-width: 3px;
+    border-right-style: dashed;
+    border-right-color: greenyellow;
+}
+
+.border-base {
+    border-bottom-width: 4px;
+    border-bottom-style: double;
+    border-bottom-color: orange;
+}
+
+.borda-esquerda {
+    border-left-width: 5px;
+    border-left-style: groove;
+    border-left-color: brown;
+}
+
+.borda-completa {
+    /* border-top-width: 1px;
+    border-top-style: dotted;
+    border-top-color: blueviolet; */
+
+    /* short hand: width style color */
+
+    border-top: 1px dotted blueviolet;
+    border-right: 2px groove crimson;
+    border-bottom: 3px outset paleturquoise;
+    border-left: 3px outset palegreen;
+
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.imagem-codigo {
+    background-image: url("https://www.tse.jus.br/imagens/fotos/codigo-fonte-06-09.2023/@@images/deef371c-29fd-4b01-98c6-404f3a7bc92b.jpeg");
+
+    width: 398px;
+    height: 603px;
+    display: inline-block;
+    background-size: cover;
+    background-position: center;
+    border-radius: 40px;
+    border: 4px solid orangered;
+}
+
+.botao-estilizado {
+    padding-top: 3px;
+    padding-right: 10px;
+    padding-bottom: 3px;
+    padding-left: 10px;
+    background-color: rgb(239, 68, 68);
+    color: #fff;
+    border: 0px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.botao-estilizado:hover {
+    cursor: pointer;
+    background-color: rgb(220, 38, 38)
+}
+
+.tabela-xmen {
+    width: 100%;
+    border: 1px solid black;
+    border-radius: 8px;
+}
+
+.tabela-xmen thead tr {
+    background-color: #4f46e5;
+    color: #fff;
+}
+
+/* clas="tabela-xmen"
+<thead>
+<tr>
+<th> <----*/
+
+.tabela-xmen thead tr th,
+.tabela-xmen tbody tr td {
+    /* padding: 14; */
+    padding: 14px 16px;
+    text-align: left;
+}
+
+.tabela-xmen tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+    transition: background 0.2s ease;
+}
+
+.tabela-xmen tbody tr:nth-child(even){
+    background-color: #f9fafb;
+}
+
+.tabela-xmen tbody tr:hover{
+    background-color: #eef2ff;
+}
+
+.tabela-smen thead th{
+    font-size: 15px;
+    letter-spacing: 0.5s;
+}
+
+.tabela-xmen thead td{
+    color: #444;
+}
+
+.tabela-xmen tbody tr td img{
+    max-width: 100px;
+}
